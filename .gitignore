@@ -49,5 +49,6 @@ backend/.venv/
 src-tauri/target/
 client_secret*.json
 .uploaded_images/
+.ultron-launcher.log
 local.db
 *.db-journal
