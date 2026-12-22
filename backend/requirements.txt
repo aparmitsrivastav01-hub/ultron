@@ -1,0 +1,14 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+python-dotenv>=1.0,<2.0
+gnani-vachana==0.12.0
+# TinyFish internet tools (search, fetch, web agent) as LangChain tools.
+langchain-tinyfish>=0.1.2
+# Local Windows computer-use agent dependencies (Phase 1 & 2).
+httpx>=0.27,<1.0
+mss>=10.0,<11.0
+pywinauto>=0.6.9,<1.0
+pyautogui>=0.9.54,<1.0
+pillow>=11.0,<14.0
+pywin32>=306; sys_platform == "win32"
+psutil>=6.0,<8.0
